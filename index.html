@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>نریمان | وب‌سایت شخصی</title>
+<meta name="description" content="وب‌سایت شخصی نریمان، دانشجوی مهندسی کامپیوتر؛ آشنایی با مهارت‌ها، پروژه‌ها و علاقه‌مندی‌های من در دنیای فناوری و برنامه‌نویسی.">
+
+<meta name="keywords" content="نریمان، مهندسی کامپیوتر، برنامه‌نویسی، طراحی وب، پروژه‌های نرم‌افزاری">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- منوی سایت -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">
+    NARIMAN<span>.</span>
+</a>
+
+            <button class="menu-button" id="menuButton">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">خانه</a></li>
+                <li><a href="#about">درباره من</a></li>
+                <li><a href="#skills">مهارت‌ها</a></li>
+                <li><a href="#projects">پروژه‌ها</a></li>
+                <li><a href="#contact">تماس با من</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- صفحه اصلی -->
+    <main>
+
+        <section class="hero" id="home">
+    <div class="hero-content">
+
+        <span class="welcome">
+            به وب‌سایت شخصی من خوش آمدید
+        </span>
+
+        <h1>
+            سلام، من <span>نریمان</span> هستم
+        </h1>
+
+        <h2>دانشجوی مهندسی کامپیوتر</h2>
+
+        <p>
+            علاقه‌مند به برنامه‌نویسی، طراحی وب
+            و دنیای فناوری هستم.
+        </p>
+
+        <a href="#about" class="main-button">
+            بیشتر درباره من
+        </a>
+
+    </div>
+</section>
+
+        <!-- درباره من -->
+        <section class="section" id="about">
+
+    <h2 class="section-title">درباره من</h2>
+
+    <p class="section-description">
+        من نریمان هستم و دانشجوی مهندسی کامپیوترم.
+        به دنیای فناوری، برنامه‌نویسی و طراحی وب علاقه دارم.
+        هدف من یادگیری مهارت‌های جدید و ساخت پروژه‌های
+        خلاقانه و کاربردی است.
+    </p>
+
+</section>
+
+        <!-- مهارت‌ها -->
+           <section class="section skills" id="skills">
+
+    <h2 class="section-title">مهارت‌های من</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>ساختار صفحات وب</p>
+            <span>در حال یادگیری</span>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>طراحی و زیباسازی سایت</p>
+            <span>در حال یادگیری</span>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>ایجاد امکانات تعاملی</p>
+            <span>در حال یادگیری</span>
+        </div>
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>برنامه‌نویسی و حل مسائل</p>
+            <span>در حال یادگیری</span>
+        </div>
+
+    </div>
+
+        <!-- پروژه‌ها -->
+        <section class="section" id="projects">
+
+    <h2 class="section-title">پروژه‌های من</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>وب‌سایت شخصی نریمان</h3>
+            <p>طراحی و توسعه وب‌سایت شخصی با HTML و CSS</p>
+            <span>در حال ساخت</span>
+        </div>
+
+        <div class="card">
+            <h3>پروژه برنامه‌نویسی</h3>
+            <p>تمرین و ساخت برنامه‌های کاربردی با پایتون</p>
+            <span>در حال یادگیری</span>
+        </div>
+
+        <div class="card">
+            <h3>پروژه طراحی وب</h3>
+            <p>ساخت صفحات اینترنتی مدرن و زیبا</p>
+            <span>در برنامه آینده</span>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- تماس با من -->
+       <section class="section contact" id="contact">
+
+    <h2 class="section-title">تماس با من</h2>
+
+    <p class="section-description">
+        از طریق فرم زیر می‌توانی پیام خود را برای من بنویسی.
+    </p>
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            placeholder="نام شما"
+            required
+        >
+
+        <input
+            type="email"
+            placeholder="ایمیل شما"
+            required
+        >
+
+        <textarea
+            placeholder="پیام شما"
+            required
+        ></textarea>
+
+        <button type="submit" class="main-button">
+            ارسال پیام
+        </button>
+
+        <p id="formMessage"></p>
+
+    </form>
+
+</section> 
+
+    </main>
+
+    <!-- پایین سایت -->
+    <footer>
+        <p>تمام حقوق این وب‌سایت متعلق به نریمان است.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
