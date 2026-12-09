@@ -1,4 +1,3 @@
-/* تنظیمات عمومی */
 * {
     margin: 0;
     padding: 0;
@@ -7,345 +6,201 @@
 }
 
 body {
-    font-family: Tahoma, sans-serif;
-    background: #f5f8ff;
-    color: #172554;
-    line-height: 1.9;
+    font-family: Arial, sans-serif;
+    background: #050b18;
+    color: #ffffff;
+    overflow-x: hidden;
 }
 
-/* منوی سایت */
-header {
-    background: #ffffff;
-    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
-    position: sticky;
-    top: 0;
-    z-index: 100;
+:root {
+    --blue: #168cff;
+    --light-blue: #55c5ff;
+    --dark: #050b18;
 }
 
 .navbar {
-    max-width: 1150px;
-    margin: auto;
-    padding: 15px 25px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 25px 8%;
+    background: rgba(5, 11, 24, 0.9);
+    border-bottom: 1px solid rgba(22, 140, 255, 0.2);
 }
 
 .logo {
-    color: #0756c9;
-    font-size: 27px;
+    font-size: 35px;
     font-weight: bold;
+    color: white;
     text-decoration: none;
 }
 
 .logo span {
-    color: #38a0ff;
+    color: var(--blue);
 }
 
-.nav-links {
+nav {
     display: flex;
-    list-style: none;
-    gap: 25px;
+    gap: 30px;
 }
 
-.nav-links a {
+nav a {
+    color: #b8c5d8;
     text-decoration: none;
-    color: #172554;
     transition: 0.3s;
 }
 
-.nav-links a:hover {
-    color: #0756c9;
+nav a:hover {
+    color: var(--light-blue);
 }
 
-.menu-button {
-    display: none;
-    border: none;
-    background: none;
-    font-size: 26px;
-    cursor: pointer;
-}
-
-/* صفحه اصلی */
 .hero {
-    min-height: 510px;
+    min-height: 85vh;
     display: flex;
+    justify-content: space-between;
     align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 70px 20px;
-    background: linear-gradient(135deg, #063b91, #0879e8);
-    color: white;
+    padding: 70px 10%;
+    gap: 40px;
+    background:
+        radial-gradient(circle at 75% 50%,
+        rgba(0, 105, 255, 0.16), transparent 35%);
 }
 
 .hero-content {
-    max-width: 750px;
+    max-width: 650px;
 }
 
 .welcome {
-    color: #c9e2ff;
+    color: var(--light-blue);
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
 }
 
 .hero h1 {
-    font-size: 43px;
-    margin: 15px 0;
-}
-
-.hero h1 span {
-    color: #8bc5ff;
-}
-
-.hero h2 {
-    font-size: 23px;
+    font-size: clamp(40px, 6vw, 75px);
     margin-bottom: 15px;
 }
 
-.hero p {
-    margin-bottom: 30px;
+.hero h1 span,
+.info-section h2 span {
+    color: var(--blue);
+    text-shadow: 0 0 25px rgba(22, 140, 255, 0.5);
 }
 
-/* دکمه‌ها */
-.main-button {
-    display: inline-block;
-    background: white;
-    color: #0756c9;
-    padding: 12px 28px;
-    border: none;
-    border-radius: 10px;
-    text-decoration: none;
-    font-family: inherit;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.main-button:hover {
-    background: #dcecff;
-    transform: translateY(-3px);
-}
-
-/* بخش‌های سایت */
-.section {
-    max-width: 1100px;
-    margin: 65px auto;
-    padding: 30px 25px;
-    text-align: center;
-}
-
-.section-title {
-    color: #0756c9;
-    font-size: 30px;
+.hero h2 {
+    color: #9ab5d8;
+    font-size: 25px;
     margin-bottom: 20px;
 }
 
-.section-description {
-    max-width: 750px;
-    margin: auto;
+.description {
+    color: #9caec6;
+    line-height: 1.9;
+    max-width: 480px;
+    margin-bottom: 30px;
 }
 
-/* کارت‌ها */
-.cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-    margin-top: 30px;
-}
-
-.card {
-    background: white;
-    padding: 30px 20px;
-    border-radius: 16px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+.main-button {
+    display: inline-block;
+    padding: 15px 25px;
+    background: var(--blue);
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    box-shadow: 0 0 25px rgba(22, 140, 255, 0.35);
     transition: 0.3s;
 }
 
-.card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 25px rgba(7,86,201,0.12);
+.main-button:hover {
+    transform: translateY(-4px);
+    background: #0874dc;
 }
 
-.card h3 {
-    color: #0756c9;
-    margin-bottom: 10px;
+.hero-logo {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-width: 260px;
+    min-height: 260px;
 }
 
-/* فرم تماس */
-.contact form {
-    max-width: 550px;
-    margin: 25px auto;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
+.n-circle {
+    width: 220px;
+    height: 220px;
+    border: 2px solid var(--blue);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 130px;
+    font-weight: bold;
+    color: var(--light-blue);
+    box-shadow: 0 0 35px rgba(22, 140, 255, 0.4),
+                inset 0 0 35px rgba(22, 140, 255, 0.15);
+    z-index: 1;
 }
 
-.contact input,
-.contact textarea {
-    width: 100%;
-    padding: 14px;
-    border: 1px solid #d5e2f5;
-    border-radius: 9px;
-    font-family: inherit;
-    font-size: 14px;
-    text-align: right;
+.glow {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: rgba(0, 110, 255, 0.12);
+    filter: blur(45px);
 }
 
-.contact textarea {
-    min-height: 130px;
-    resize: vertical;
-}
-
-.contact input:focus,
-.contact textarea:focus {
-    outline: 2px solid #75aaff;
-}
-
-#formMessage {
-    color: #087c46;
-}
-
-/* پایین سایت */
-footer {
-    background: #063b91;
-    color: white;
+.info-section {
+    padding: 90px 10%;
     text-align: center;
-    padding: 25px;
+    border-top: 1px solid rgba(22, 140, 255, 0.15);
 }
 
-/* نمایش در موبایل */
-@media (max-width: 700px) {
+.info-section h2 {
+    font-size: 38px;
+    margin-bottom: 25px;
+}
 
-    .menu-button {
-        display: block;
+.info-section p {
+    color: #a7b8d0;
+    line-height: 2;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #71839d;
+    border-top: 1px solid rgba(22, 140, 255, 0.15);
+}
+
+@media (max-width: 750px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
     }
 
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 65px;
-        right: 0;
-        left: 0;
-        background: white;
-        flex-direction: column;
-        text-align: center;
-        padding: 20px;
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
         gap: 15px;
     }
 
-    .nav-links.active {
-        display: flex;
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 7%;
     }
 
-    .hero h1 {
-        font-size: 30px;
+    .hero-logo {
+        min-width: 200px;
+        min-height: 200px;
+    }
+
+    .n-circle {
+        width: 170px;
+        height: 170px;
+        font-size: 100px;
     }
 
     .hero h2 {
-        font-size: 19px;
-    }
-
-    .cards {
-        grid-template-columns: 1fr;
-    }
-
-    .section {
-        margin: 35px auto;
-    }
-}
-/* انیمیشن ورود بخش‌ها */
-
-@keyframes fadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(35px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.hero-content {
-    animation: fadeUp 1s ease;
-}
-
-.section {
-    animation: fadeUp 1s ease;
-}
-
-/* افکت زیباتر کارت‌ها */
-
-.card {
-    border: 1px solid #e1ebff;
-    cursor: default;
-}
-
-.card:hover {
-    border-color: #0756c9;
-    transform: translateY(-10px) scale(1.02);
-}
-
-/* افکت دکمه */
-
-.main-button {
-    box-shadow: 0 5px 15px rgba(0, 40, 120, 0.15);
-}
-
-.main-button:hover {
-    box-shadow: 0 8px 20px rgba(0, 40, 120, 0.25);
-}
-.reveal {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.8s ease, transform 0.8s ease;
-}
-
-.reveal.show {
-    opacity: 1;
-    transform: translateY(0);
-}
-.card span {
-    display: inline-block;
-    margin-top: 12px;
-    padding: 6px 12px;
-    background: #e6f2ff;
-    color: #0879E8;
-    border-radius: 20px;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-.card {
-    transition: 0.3s ease;
-}
-
-.card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 10px 25px rgba(8, 121, 232, 0.15);
-}/* بهینه‌سازی نمایش سایت در موبایل */
-
-@media (max-width: 768px) {
-
-    .hero-content h1 {
-        font-size: 30px;
-    }
-
-    .hero-content h2 {
         font-size: 20px;
     }
-
-    .cards {
-        grid-template-columns: 1fr;
-    }
-
-    .section {
-        padding: 50px 20px;
-    }
-
-    .main-button {
-        width: 100%;
-        text-align: center;
-    }
-
 }
