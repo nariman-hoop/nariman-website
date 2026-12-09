@@ -204,3 +204,38 @@ footer {
         font-size: 20px;
     }
 }
+body {
+    direction: rtl;
+    font-family: Tahoma, Arial, sans-serif;
+    text-align: right;
+}
+
+.navbar {
+    direction: rtl;
+}
+
+nav {
+    direction: rtl;
+}
+
+.hero {
+    direction: rtl;
+}
+
+.hero-content {
+    text-align: right;
+}
+
+.info-section {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+}
+
+@media (max-width: 750px) {
+    .hero-content {
+        text-align: center;
+    }
+}
