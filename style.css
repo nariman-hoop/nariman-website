@@ -299,6 +299,38 @@ footer {
     color: #38aaff;
     margin-bottom: 15px;
 }
+/* طراحی حرفه‌ای کارت‌های پروژه */
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.project-card {
+    background: linear-gradient(145deg, #102344, #071124);
+    border: 1px solid rgba(22, 140, 255, 0.35);
+    border-radius: 18px;
+    padding: 35px 22px;
+    text-align: center;
+    transition: all 0.35s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    border-color: #168cff;
+    box-shadow: 0 0 30px rgba(22, 140, 255, 0.3);
+}
+
+.project-icon {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.project-card h3 {
+    color: #38aaff;
+    margin-bottom: 15px;
+}
 
 .project-card p {
     color: #a7b8d0;
