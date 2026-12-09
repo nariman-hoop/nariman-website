@@ -342,3 +342,18 @@ footer {
     color: #55c5ff;
     font-size: 13px;
 }
+@keyframes projectGlow {
+    0% {
+        box-shadow: 0 0 5px rgba(22, 140, 255, 0.1);
+    }
+    50% {
+        box-shadow: 0 0 18px rgba(22, 140, 255, 0.25);
+    }
+    100% {
+        box-shadow: 0 0 5px rgba(22, 140, 255, 0.1);
+    }
+}
+
+.project-card {
+    animation: projectGlow 3s infinite ease-in-out;
+}
